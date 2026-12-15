@@ -1,6 +1,6 @@
 {
   "name": "@localnerve/image-size",
-  "version": "2.1.5",
+  "version": "2.1.6",
   "description": "Get dimensions of any image file",
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
@@ -102,8 +102,8 @@
   ],
   "license": "MIT",
   "devDependencies": {
-    "@biomejs/biome": "^2.6.3",
-    "@types/node": "^26.6.5",
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^26.6.12",
     "tsup": "9.0.0",
     "typescript": "7.0.2"
   },
